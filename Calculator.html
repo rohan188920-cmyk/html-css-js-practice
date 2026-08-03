@@ -1,0 +1,27 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+    <TITLE>Calculator</TITLE>
+</HEAD>
+<BODY style="background-color: rgb(107, 0, 207);">
+    <h1>Calculator</h1>
+    <p>Here is your answer:</p>
+    <script>
+        let a = prompt("What do you want to do? (add, subtract, multiply, divide)");
+        let b = Number(prompt("Enter the first number:"));
+        let c = Number(prompt("Enter the second number:"));
+        if (a == "multiply") {
+            document.write("The result is: " + (b * c));
+        } else if (a == "divide") {
+            document.write("The result is: " + (b / c));
+        } else if (a == "add") {
+            document.write("The result is: " + (b + c));
+        } else if (a == "subtract") {
+            document.write("The result is: " + (b - c));
+        } else {
+            document.write("Invalid operation.");
+        }
+        document.write("<br><br>Thank you for using the calculator!");
+    </script>
+</BODY>
+</HTML>
